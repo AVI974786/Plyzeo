@@ -6,16 +6,16 @@ Plyzeo réunit vos comptes IMAP et SMTP dans une boîte de réception unifiée. 
 
 ![Boîte de réception de Plyzeo en mode clair, avec des messages fictifs](./reception.png)
 
-## Télécharger la version 1.0.1
+## Télécharger la version 1.0.4
 
 **Windows 11 x64.** Cette version est distribuée sans signature numérique. Windows peut afficher un avertissement.
 
 | Format | Utilisation |
 | --- | --- |
-| [Installateur Windows](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.1/Plyzeo-Setup-1.0.1-x64.exe) | Fermez Plyzeo puis lancez l’assistant pour ajouter l’application au menu Démarrer. |
-| [Archive ZIP](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.1/Plyzeo-1.0.1-Windows-x64.zip) | Extrayez tout le dossier puis ouvrez `Plyzeo.exe`. Le profil reste sur le PC. |
+| [Installateur Windows](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.4/Plyzeo-Setup-1.0.4-x64.exe) | Fermez Plyzeo puis lancez l’assistant pour ajouter l’application au menu Démarrer. |
+| [Archive ZIP](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.4/Plyzeo-1.0.4-Windows-x64.zip) | Extrayez tout le dossier puis ouvrez `Plyzeo.exe`. Le profil reste sur le PC. |
 
-Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileHash .\Plyzeo-Setup-1.0.1-x64.exe -Algorithm SHA256` en adaptant le nom si vous avez choisi le ZIP. Comparez le résultat avec les [empreintes de la version](./SHA256-1.0.1.txt).
+Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileHash .\Plyzeo-Setup-1.0.4-x64.exe -Algorithm SHA256` en adaptant le nom si vous avez choisi le ZIP. Comparez le résultat avec les [empreintes de la version](./SHA256-1.0.4.txt).
 
 ## Premiers pas
 
@@ -28,8 +28,8 @@ Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileH
 
 - **Gmail** nécessite un mot de passe d’application si votre compte le permet. La connexion Google en un clic et la synchronisation Microsoft Graph sont indisponibles dans cette édition. Outlook.com s’ouvre dans le navigateur.
 - **Instagram** s’affiche dans une vue intégrée avec des sessions séparées. Les DM personnels restent sur Instagram.
-- **Classement** et état de lecture restent locaux. Consultez les [limites de synchronisation](https://avi974786.github.io/Plyzeo/guide/Guide-Plyzeo.html#limites) avant de retirer une boîte.
-- **Mises à jour** manuelles depuis [GitHub Releases](https://github.com/AVI974786/Plyzeo/releases/latest).
+- **Corbeille, archivage et lecture** se synchronisent sur Gmail avec un mot de passe d’application et les comptes IMAP compatibles. Dans **Comptes et préférences → Synchroniser les anciens messages**, un aperçu permet de reprendre les anciens archivages et états de lecture par compte.
+- **Mises à jour** vérifiables dans **Aide → Rechercher des mises à jour**. La vérification quotidienne est facultative. Téléchargez et installez les nouvelles versions depuis [GitHub Releases](https://github.com/AVI974786/Plyzeo/releases/latest).
 
 Ce dépôt héberge le site et la documentation. Pour installer l’application, utilisez les fichiers Windows de la version publiée. Les archives « Source code » générées par GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 

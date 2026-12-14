@@ -2,7 +2,7 @@
 
 Plyzeo réunit vos comptes IMAP et SMTP dans une boîte de réception unifiée. Importez les paramètres de plusieurs comptes Outlook classique ou Thunderbird, personnalisez le volet de lecture et accédez à Instagram Direct dans la même fenêtre. Après activation, Plyzeo relève et envoie vos mails même quand Outlook est fermé.
 
-[Site de Plyzeo](https://avi974786.github.io/Plyzeo/) · [Guide illustré](https://avi974786.github.io/Plyzeo/guide/Guide-Plyzeo.html) · [Confidentialité](https://avi974786.github.io/Plyzeo/confidentialite.html) · [Versions](https://github.com/AVI974786/Plyzeo/releases)
+[Fiche AVI DEV sur SecWan](https://secwan.fr/avi-dev/plyzeo/) · [Site de Plyzeo](https://avi974786.github.io/Plyzeo/) · [Guide illustré](https://avi974786.github.io/Plyzeo/guide/Guide-Plyzeo.html) · [Confidentialité](https://avi974786.github.io/Plyzeo/confidentialite.html) · [Versions](https://github.com/AVI974786/Plyzeo/releases)
 
 ![Boîte de réception de Plyzeo en mode clair, avec des messages fictifs](./reception.png)
 

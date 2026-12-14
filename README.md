@@ -33,6 +33,10 @@ Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileH
 
 Ce dépôt héberge le site et la documentation. Pour installer l’application, utilisez les fichiers Windows de la version publiée. Les archives « Source code » générées par GitHub contiennent uniquement les fichiers du dépôt de diffusion.
 
+## Soutenir Plyzeo
+
+Connectez-vous à GitHub et cliquez sur **Star** en haut de la fiche pour ajouter Plyzeo à vos favoris et soutenir le projet. Un retour sur une fonction ou un problème est aussi le bienvenu dans les [tickets GitHub](https://github.com/AVI974786/Plyzeo/issues).
+
 **AVI-DEV** · [contact@secwan.fr](mailto:contact@secwan.fr) · [Licences tierces](./guide/NOTICES.txt)
 
 Pour toute demande d’assistance, indiquez votre version de Windows et de Plyzeo. Gardez vos mots de passe, codes de connexion et messages privés confidentiels.

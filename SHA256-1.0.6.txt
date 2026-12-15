@@ -1,0 +1,2 @@
+80f93640cb690ad072b849ac644da73549c6cec80887cab1e10416b9db2f4048  Plyzeo-Setup-1.0.6-x64.exe
+29dd559a503d2e9bbd091ace1739b4cd8e4ba7c1cda085c59b52b2a5026c4b6c  Plyzeo-1.0.6-Windows-x64.zip

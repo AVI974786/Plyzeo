@@ -6,16 +6,16 @@ Plyzeo réunit vos comptes IMAP et SMTP dans une boîte de réception unifiée. 
 
 ![Boîte de réception de Plyzeo en mode clair, avec des messages fictifs](./reception.png)
 
-## Télécharger la version 1.0.4
+## Télécharger la version 1.0.5
 
 **Windows 11 x64.** Cette version est distribuée sans signature numérique. Windows peut afficher un avertissement.
 
 | Format | Utilisation |
 | --- | --- |
-| [Installateur Windows](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.4/Plyzeo-Setup-1.0.4-x64.exe) | Fermez Plyzeo puis lancez l’assistant pour ajouter l’application au menu Démarrer. |
-| [Archive ZIP](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.4/Plyzeo-1.0.4-Windows-x64.zip) | Extrayez tout le dossier puis ouvrez `Plyzeo.exe`. Le profil reste sur le PC. |
+| [Installateur Windows](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.5/Plyzeo-Setup-1.0.5-x64.exe) | Fermez Plyzeo puis lancez l’assistant pour ajouter l’application au menu Démarrer. |
+| [Archive ZIP](https://github.com/AVI974786/Plyzeo/releases/download/v1.0.5/Plyzeo-1.0.5-Windows-x64.zip) | Extrayez tout le dossier puis ouvrez `Plyzeo.exe`. Le profil reste sur le PC. |
 
-Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileHash .\Plyzeo-Setup-1.0.4-x64.exe -Algorithm SHA256` en adaptant le nom si vous avez choisi le ZIP. Comparez le résultat avec les [empreintes de la version](./SHA256-1.0.4.txt).
+Pour vérifier un fichier, ouvrez PowerShell dans son dossier. Lancez `Get-FileHash .\Plyzeo-Setup-1.0.5-x64.exe -Algorithm SHA256` en adaptant le nom si vous avez choisi le ZIP. Comparez le résultat avec les [empreintes de la version](./SHA256-1.0.5.txt).
 
 ## Premiers pas
 
